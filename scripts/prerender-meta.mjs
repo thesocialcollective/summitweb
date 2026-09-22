@@ -16,7 +16,7 @@ const DIST = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const BASE = SITE_URL;
 const IMG = `${BASE}/media/img/robot-facade-new.jpg`;
 
-const DEFAULT_TITLE = 'Summit BWT — Electric Building Wash Technology';
+const DEFAULT_TITLE = 'Summit BWT: Electric Building Wash Technology';
 
 const routes = [
   {
@@ -24,7 +24,7 @@ const routes = [
     title: DEFAULT_TITLE,
     ogTitle: DEFAULT_TITLE,
     description:
-      'Commercial building wash powered by battery-electric technology that physically scrubs the building rather than relying on water volume — up to 85% less water than conventional methods, zero on-site emissions, and no work at height. Backed by 40 years of JT Group experience.',
+      'Commercial building wash powered by battery-electric technology that physically scrubs the building rather than relying on water volume. Up to 85% less water than conventional methods, zero on-site emissions, and no work at height. Backed by 40 years of JT Group experience.',
   },
   {
     path: '/machines',
