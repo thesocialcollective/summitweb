@@ -1,0 +1,6 @@
+/* Leaflet defaults its map background to #ddd (light grey). Override it to the
+   site's near-black so any not-yet-loaded tile area blends with the dark theme
+   instead of flashing grey. Must load after leaflet/dist/leaflet.css. */
+.leaflet-container {
+  background: #0a0a0a;
+}
