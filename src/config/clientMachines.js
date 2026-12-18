@@ -1,4 +1,4 @@
-// Machine configuration for Summit BWT clients.
+// Machine configuration for SummitBWT clients.
 // Machines are referenced by id only — Blynk device tokens live server-side in
 // the BLYNK_TOKENS environment variable (see api/blynk.js), and portal
 // passwords live in PORTAL_USERS (see api/login.js). No secrets belong here.

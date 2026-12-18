@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { SITE_URL } from '../../config/appConfig';
 
 const SITE_NAME = 'Summit Building Wash Technologies';
-const DEFAULT_TITLE = 'Summit BWT | Electric Building Wash Technology';
+const DEFAULT_TITLE = 'SummitBWT | Electric Building Wash Technology';
 const DEFAULT_IMAGE = `${SITE_URL}/media/img/robot-facade-new.jpg`;
 
 // Upsert a <meta> tag by name or property, so per-route values replace the
@@ -49,7 +49,7 @@ export default function Seo({
   image = DEFAULT_IMAGE,
   noindex = false,
 }) {
-  const fullTitle = title ? `${title} | Summit BWT` : DEFAULT_TITLE;
+  const fullTitle = title ? `${title} | SummitBWT` : DEFAULT_TITLE;
   const url = `${SITE_URL}${path}`;
 
   useEffect(() => {

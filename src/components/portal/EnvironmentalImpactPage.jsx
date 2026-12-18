@@ -24,7 +24,7 @@ export default function EnvironmentalImpactPage() {
 
   const handleShare = async () => {
     const report = [
-      'Summit BWT — Environmental Impact Report',
+      'SummitBWT — Environmental Impact Report',
       user?.clientName ? `Prepared for ${user.clientName}` : null,
       '',
       `Total CO₂ avoided: ${Math.round(totalCO2).toLocaleString()} kg`,
@@ -38,7 +38,7 @@ export default function EnvironmentalImpactPage() {
 
     try {
       if (navigator.share) {
-        await navigator.share({ title: 'Summit BWT — Environmental Impact', text: report });
+        await navigator.share({ title: 'SummitBWT — Environmental Impact', text: report });
         setShareState('shared');
       } else {
         await navigator.clipboard.writeText(report);

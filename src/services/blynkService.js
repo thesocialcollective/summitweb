@@ -1,4 +1,4 @@
-// Blynk API Service for Summit BWT Machines
+// Blynk API Service for SummitBWT Machines
 import { CLIENT_MACHINES, BLYNK_PINS as PINS, PIN_CATEGORIES, hasClientAccess } from '../config/clientMachines';
 
 // All Blynk reads go through the serverless proxy (api/blynk.js), which maps
