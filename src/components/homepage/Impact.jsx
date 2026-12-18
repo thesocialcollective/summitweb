@@ -9,7 +9,7 @@ const stats = [
   { display: '6–8', label: 'Abseilers replaced by one\nmachine in a single day' },
   { display: 'Zero', label: 'On-site emissions from\nthe pressure washer' },
   { value: 3000, suffix: '', label: 'PSI maximum\nwater pressure' },
-  { display: '24kWh', label: 'Battery — up to\na full day of run time' },
+  { display: '12kWh', label: 'Battery, with\nexpandable run time' },
   { display: '13.75kg', label: 'Max CO₂ saved per hour —\nabout 70 km of driving' },
 ];
 

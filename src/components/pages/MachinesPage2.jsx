@@ -90,15 +90,14 @@ const machines = [
     ],
     specs: [
       ['Pressure', '2000–3000 PSI'],
-      ['Battery', '24 kWh · 50V'],
-      ['Net water use', '3 L/hr'],
+      ['Water flow', '0–26 L/min'],
+      ['Battery', '12 kWh · 44V'],
     ],
     whatItDoes:
       "Handles pressure-washing tasks using battery power instead of petrol or diesel, working alongside the Robot Brush Machine to finish detail areas the brush doesn't reach.",
     keyFacts: [
       'Fully battery-powered, eliminating fuel entirely',
       'Zero on-site emissions',
-      'Confirmed water use: 3 litres/hour, 18 litres/day, 360 litres/month',
       'Handles finer detail work as part of the overall wash process',
     ],
     benefits: [
@@ -116,19 +115,15 @@ const machines = [
       specs: [
         ['Pressure', '2000–3000 PSI'],
         ['Water flow', '0–26 L/min'],
-        ['Net water use', '3 L/hr · 18 L/day · 360 L/month'],
-        ['Battery', '24 kWh — half-day standard, full day on outlet'],
-        ['Battery voltage', '50V'],
-        ['Run time', 'Expandable — add a battery to extend'],
+        ['Battery', '12 kWh'],
+        ['Battery nominal voltage', '44V'],
+        ['Run time', 'Expandable'],
         ['Blaster dimensions', '585 × 453 × 310 mm'],
         ['Battery dimensions', '900 × 585 × 165 mm'],
-        ['Housing', 'Aluminium, waterproof'],
-        ['Charge indicator', 'LED state-of-charge %'],
-        ['Running cost', 'Zero fuel'],
-        ['Software', 'Remote over-the-air updates'],
+        ['Housing', 'Aluminium'],
       ],
       telemetry: ['Battery status and health', 'Power output', 'Charge input', 'Total blasting hours', 'Flow rate', 'Energy usage', 'Temperatures', 'Voltage and current', 'Location'],
-      capabilities: ['Returns unused water to the tank', 'Chemical usage available after the high-pressure outlet', 'Charges from hybrid or electric vehicles during operation', 'Colour-coded EV/battery connectors', 'Multiple mounting configurations', 'Compact — liftable by two people'],
+      capabilities: ['Zero fuel', 'Over-the-air monitoring, control and updates', 'LED state-of-charge indicator', 'Returns unused water to the tank', 'Chemical usage available after the high-pressure outlet', 'Charges from hybrid or electric vehicles during operation', 'Colour-coded EV/battery connectors', 'Multiple mounting configurations', 'Compact — liftable by two people'],
     },
   },
 ];
@@ -250,7 +245,7 @@ function MachineCard({ machine, index }) {
                         ))}
                       </ul>
 
-                      <p className="text-white/30 text-[10px] font-light uppercase tracking-[0.3em] mt-7 mb-3">Capabilities</p>
+                      <p className="text-white/30 text-[10px] font-light uppercase tracking-[0.3em] mt-7 mb-3">Features</p>
                       <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5">
                         {machine.specSheet.capabilities.map((c) => (
                           <li key={c} className="flex items-start gap-2.5 text-white/55 text-[12.5px] font-light">
