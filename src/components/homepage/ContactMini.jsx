@@ -26,8 +26,8 @@ export default function ContactMini() {
               Let's talk.
             </h2>
             <p className="text-white/45 text-[14px] font-light leading-relaxed mt-4 max-w-[42ch]">
-              Tell us about your site or fleet and we'll show you what Summit can do — cleaner results, less water,
-              less risk.
+              Tell us about your building or fleet and we'll show you what Summit can do. Cleaner results, less water
+              and less risk.
             </p>
             <div className="flex gap-2.5 mt-8">
               {socials.map((s) => (

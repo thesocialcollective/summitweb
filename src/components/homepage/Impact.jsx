@@ -3,19 +3,19 @@ import AnimatedSection from '../common/AnimatedSection';
 import CountUp from '../common/CountUp';
 import { ANIMATION_STAGGER, EASE_SMOOTH } from '../../config/appConfig';
 
-// The strongest figures from across the site — approved copy + spec sheets.
+// The strongest figures from across the site (approved copy and spec sheets).
 const stats = [
   { value: 40, suffix: '', label: 'Years of JT Group\nbuilding maintenance experience' },
-  { display: '6–8', label: 'Abseilers replaced by one\nmachine in a single day' },
+  { display: '6–8', label: "Abseilers' worth of work,\nfrom one machine in a day" },
   { display: 'Zero', label: 'On-site emissions from\nthe pressure washer' },
   { value: 3000, suffix: '', label: 'PSI maximum\nwater pressure' },
   { display: '12kWh', label: 'Battery, with\nexpandable run time' },
-  { display: '13.75kg', label: 'Max CO₂ saved per hour —\nabout 70 km of driving' },
+  { display: '13.75kg', label: 'Max CO₂ saved per hour,\nabout 70 km of driving' },
 ];
 
 const compareRows = [
   { label: 'Conventional building wash', pct: 100, tone: 'bg-white/20' },
-  { label: 'Summit — up to 85% less', pct: 15, tone: 'bg-white' },
+  { label: 'Summit, up to 85% less', pct: 15, tone: 'bg-white' },
 ];
 
 export default function Impact() {

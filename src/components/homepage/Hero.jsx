@@ -111,7 +111,7 @@ export default function Hero() {
           className="absolute bottom-10 left-6 md:left-10 z-10 pointer-events-none"
         >
           <h1 className="text-[clamp(2.2rem,5.5vw,5rem)] font-extralight tracking-[-0.04em] leading-[1.02] text-white max-w-[750px]">
-            Powering electric<br />building wash solutions
+            Cleaner buildings.<br />Fully electric.
           </h1>
 
           <motion.div

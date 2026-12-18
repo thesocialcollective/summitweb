@@ -26,7 +26,7 @@ export default function ContactPage() {
     <PageTransition>
       <Seo
         title="Contact"
-        description="Talk to Summit BWT about commercial building wash powered by battery-electric technology. Tell us about your site or fleet and we'll show you what Summit can do — cleaner results, less water, less risk."
+        description="Talk to Summit BWT about battery-electric commercial building washing. Tell us about your building or fleet and we'll show you what Summit can do."
         path="/contact"
       />
       <ScrollParticles />
@@ -61,8 +61,8 @@ export default function ContactPage() {
                 Let's talk.
               </h1>
               <p className="text-white/45 text-[14px] font-light leading-relaxed mt-4 mb-7">
-                Ready to redefine your building maintenance? Tell us about your
-                site or fleet and we'll show you what Summit can do.
+                Tell us about your building or fleet and we'll show you what Summit
+                can do.
               </p>
 
               <form onSubmit={handleSubmit} className="space-y-5">

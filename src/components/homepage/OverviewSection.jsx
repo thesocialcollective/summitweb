@@ -14,8 +14,8 @@ const iconProps = {
 
 const features = [
   {
-    title: '85% Water Reduction',
-    description: 'A fraction of the water required by traditional methods.',
+    title: 'Up to 85% Less Water',
+    description: 'A fraction of the water used by traditional methods.',
     icon: (
       <svg {...iconProps}>
         <path d="M12 2.5S5.5 9 5.5 14a6.5 6.5 0 0 0 13 0C18.5 9 12 2.5 12 2.5z" />
@@ -24,7 +24,7 @@ const features = [
   },
   {
     title: 'Zero On-Site Emissions',
-    description: 'No diesel, no petrol, no combustion — just clean battery power.',
+    description: 'No diesel, no petrol, nothing burning. Just battery power.',
     icon: (
       <svg {...iconProps}>
         <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z" />
@@ -34,7 +34,7 @@ const features = [
   },
   {
     title: 'No Work at Height',
-    description: 'No need to position personnel over the side of the building.',
+    description: 'Nobody has to go over the side of the building.',
     icon: (
       <svg {...iconProps}>
         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
@@ -44,7 +44,7 @@ const features = [
   },
   {
     title: 'Real-time Monitoring',
-    description: 'IoT dashboards for full visibility and control.',
+    description: 'Live dashboards so you can see what every machine is doing.',
     icon: (
       <svg {...iconProps}>
         <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
@@ -66,7 +66,7 @@ export default function OverviewSection() {
                   New Zealand's first fully electric robotic building wash system
                 </h2>
                 <p className="text-white/45 text-[14px] font-light leading-relaxed mt-6 max-w-[40ch]">
-                  Backed by 40 years of JT Group's hands-on building maintenance experience.
+                  Built on 40 years of hands-on building maintenance at JT Group.
                 </p>
               </div>
 
