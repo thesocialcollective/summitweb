@@ -33,8 +33,8 @@ const icons = {
   signal: (<svg {...iconProps}><path d="M4 20V10M9 20V4M14 20v-8M19 20V8" /></svg>),
 };
 
-// Copy taken verbatim from the approved Summit BWT website documents and the
-// Electric Water Blaster technical spec sheet.
+// Facts from the approved Summit BWT website documents and the Electric Water
+// Blaster spec sheet (updated with Ben Zimmer's corrections, Dec 2026).
 const machines = [
   {
     name: 'Robot Brush Machine',
@@ -44,38 +44,38 @@ const machines = [
     features: [
       { label: 'No Work at Height', icon: icons.shieldCheck },
       { label: 'Up to 85% Less Water', icon: icons.droplet },
-      { label: 'Car-Wash-Style Brush', icon: icons.brush },
-      { label: 'Replaces 6–8 Abseilers', icon: icons.faster },
+      { label: 'Car-Wash Style Brush', icon: icons.brush },
+      { label: 'Work of 6–8 Abseilers', icon: icons.faster },
     ],
     specs: [
       ['Power', 'Battery-electric'],
       ['Deployment', 'Climbs standard abseiling ropes'],
-      ['Capacity', 'Replaces 6–8 abseilers in a single day'],
+      ['Capacity', 'The work of 6–8 abseilers in a day'],
     ],
     whatItDoes:
-      'Physically scrubs building exteriors using a large, car-wash-style brush and filtered water, replacing water pressure with direct contact. Where conventional methods rely on force from a distance, the Robot Brush Machine makes contact with the surface itself, the same principle behind a genuinely thorough clean, applied at building scale.',
+      "Scrubs the outside of the building with a large, car-wash style brush and filtered water. Instead of blasting the surface from a distance, the brush does the work in direct contact with the glass and frames. It's the same way you'd get a proper clean by hand, just at building scale.",
     keyFacts: [
       'Patented robotic technology',
-      'Uses a large, car-wash-style brush for direct surface contact',
-      'Applies filtered water for a controlled, high-quality clean',
-      'Climbs standard abseiling ropes for deployment, working with existing building access infrastructure',
-      'Battery-electric powered',
-      'Replaces 6–8 abseilers in a single day',
-      'Removes the need to position personnel over the side of a building: a significant Health & Safety advancement',
-      'Delivers a more thorough result than manual hand scrubbing, with consistent pressure and technique on every pass',
-      'Suited to complex and large-scale facades, including curved glass and heavily soiled commercial exteriors',
+      'Scrubs the surface with a large, car-wash style brush',
+      'Uses filtered water for a controlled, quality clean',
+      'Climbs standard abseiling ropes, so it works with the access gear your building already has',
+      'Battery-electric',
+      'Does the work of 6–8 abseilers in a day',
+      'Nobody has to go over the side of the building, a big step forward for health and safety',
+      'Cleans more thoroughly than scrubbing by hand, with the same pressure and technique on every pass',
+      'Handles large and complex facades, including curved glass and heavily soiled exteriors',
     ],
     benefits: [
-      { title: 'A deeper clean', body: 'Physical scrubbing clears buildup on frames and sealants that pressure washing and mop-and-blade methods often miss, buildup that leads to staining down the track.' },
-      { title: 'Significant water savings', body: 'Because it scrubs rather than sprays, the Robot Brush Machine uses a fraction of the water of conventional pressure washing methods.' },
-      { title: 'No risk to your building', body: "Because it doesn't rely on high-pressure water, there's none of the surface damage or warranty risk that can come with aggressive pressure washing." },
-      { title: 'A genuine safety upgrade', body: 'The Robot Brush Machine climbs standard abseiling ropes, working with the access infrastructure your building already has, and it removes the need to position personnel over the side of the building at all. One less risk for your team, your contractors, and your insurer to think about.' },
-      { title: 'Real capacity', body: 'One machine replaces 6–8 abseilers working manually, on a single site, in a single day.' },
-      { title: 'Battery-electric', body: 'Powered entirely by battery, with no fuel and no on-site emissions.' },
+      { title: 'A deeper clean', body: "Scrubbing clears the grime that builds up on frames and sealants. Pressure washing and mop and blade often leave it behind, and that's what causes staining later on." },
+      { title: 'Less water', body: 'It scrubs instead of sprays, so it uses a fraction of the water of a pressure wash.' },
+      { title: 'Easy on your building', body: "There's no high-pressure water, so there's no risk of damaging surfaces or voiding warranties." },
+      { title: 'Safer for everyone', body: "The machine climbs standard abseiling ropes using the access your building already has, so nobody needs to go over the side. That's one less risk for your team, your contractors and your insurer." },
+      { title: 'More done in a day', body: 'One machine does the work of 6–8 abseilers on a single site, in a single day.' },
+      { title: 'Battery-electric', body: 'Runs on battery power, with no fuel and no emissions on site.' },
     ],
     whyItMatters:
-      'Traditional methods, including mop and blade cleaning and pressure washing, either fail to clear buildup on frames and sealants (leading to future staining) or risk damaging surfaces and voiding warranties. The Robot Brush Machine delivers a deeper, more thorough clean without those risks, and without putting anyone at height. Results also vary less than they do with manual crews. Different technicians bring different pressure and different effort. A machine-delivered process applies the same standard every time, which matters for building owners managing multiple sites where consistency is a procurement requirement, not a nice-to-have.',
-    inShort: 'A cleaner building, delivered more safely, without the drawbacks of conventional methods.',
+      "Mop and blade cleaning and pressure washing both have their problems. One leaves grime on frames and sealants that turns into staining down the track. The other can damage surfaces and void warranties. The Robot Brush Machine gives you a deeper clean without either risk, and without putting anyone at height. You also get the same result every time. Two people will always clean a little differently, but the machine doesn't, and that matters if you look after more than one building.",
+    inShort: 'A cleaner building, done more safely, without the downsides of the old methods.',
   },
   {
     name: 'Battery Electric Pressure Washer',
@@ -94,24 +94,24 @@ const machines = [
       ['Battery', '12 kWh · 44V'],
     ],
     whatItDoes:
-      "Handles pressure-washing tasks using battery power instead of petrol or diesel, working alongside the Robot Brush Machine to finish detail areas the brush doesn't reach.",
+      "Does the pressure washing on battery power instead of petrol or diesel. It works alongside the Robot Brush Machine and picks up the detail areas the brush can't reach.",
     keyFacts: [
-      'Fully battery-powered, eliminating fuel entirely',
-      'Zero on-site emissions',
-      'Handles finer detail work as part of the overall wash process',
+      'Runs fully on battery, with no fuel at all',
+      'Zero emissions on site',
+      'Takes care of the finer detail work in every wash',
     ],
     benefits: [
-      { title: 'Zero on-site emissions', body: 'No fuel, no fumes, no combustion. Just clean power doing the work.' },
-      { title: 'A genuine ESG credential', body: 'For building owners and facilities managers with sustainability or environmental reporting requirements, this isn\'t a "greener" claim. It\'s a contractor whose equipment produces no on-site emissions at all.' },
-      { title: 'App-controlled power', body: 'Operated via a phone app, the operator has full control over power and energy usage, meaning far cheaper running costs than fuel-powered alternatives.' },
-      { title: 'Low to no noise', body: 'Quiet operation is a genuine win for both crew wellbeing and the public around the building. No engine noise disrupting the site or the street.' },
-      { title: 'Consistent, reliable performance', body: "Battery power delivers the same performance you'd expect from fuel-powered equipment, without the environmental trade-off." },
+      { title: 'Zero emissions on site', body: 'No fuel, no fumes and nothing burning on site.' },
+      { title: 'Something real to report', body: 'If you report on sustainability, this is something you can point to. The equipment on your site produces no emissions while it works.' },
+      { title: 'Controlled from a phone', body: 'The operator runs it from an app, with full control over power and energy use. That means much lower running costs than a fuel-powered machine.' },
+      { title: 'Low to no noise', body: "No engine noise, which is better for the crew, the people in the building and anyone walking past." },
+      { title: 'Does the job properly', body: "You get the performance you'd expect from a fuel-powered machine, without the fuel." },
     ],
     whyItMatters:
-      'For building owners with ESG or sustainability reporting requirements, this is a material credential: a contractor whose equipment produces zero on-site emissions, not just a “greener” claim. Removing fuel from the process removes a variable entirely. There\'s no petrol or diesel to source, store, or account for on-site, and no combustion emissions to offset. For procurement teams weighing supplier credentials against sustainability frameworks, that\'s a straightforward, verifiable fact rather than a claim to take on trust.',
-    inShort: 'The finishing detail of a Summit clean, with none of the environmental cost.',
+      "If your building has ESG or sustainability targets, this helps. The machine produces zero emissions on site, and that's a simple fact anyone can check. There's no petrol or diesel to bring on site, store or account for, and no combustion emissions to offset.",
+    inShort: 'The finishing touches of a Summit clean, without the environmental cost.',
     specSheet: {
-      comparison: 'Every hour of operation saves a maximum of 13.75 kg of CO₂ — around 70 km of driving in a standard passenger vehicle.',
+      comparison: 'Every hour of use saves up to 13.75 kg of CO₂, about the same as driving 70 km in a standard car.',
       specs: [
         ['Pressure', '2000–3000 PSI'],
         ['Water flow', '0–26 L/min'],
@@ -123,7 +123,7 @@ const machines = [
         ['Housing', 'Aluminium'],
       ],
       telemetry: ['Battery status and health', 'Power output', 'Charge input', 'Total blasting hours', 'Flow rate', 'Energy usage', 'Temperatures', 'Voltage and current', 'Location'],
-      capabilities: ['Zero fuel', 'Over-the-air monitoring, control and updates', 'LED state-of-charge indicator', 'Returns unused water to the tank', 'Chemical usage available after the high-pressure outlet', 'Charges from hybrid or electric vehicles during operation', 'Colour-coded EV/battery connectors', 'Multiple mounting configurations', 'Compact — liftable by two people'],
+      capabilities: ['Zero fuel', 'Over-the-air monitoring, control and updates', 'LED state-of-charge indicator', 'Returns unused water to the tank', 'Chemicals can be added after the high-pressure outlet', 'Charges from a hybrid or electric vehicle while it runs', 'Colour-coded EV/battery connectors', 'Multiple mounting configurations', 'Compact enough for two people to lift'],
     },
   },
 ];
@@ -260,7 +260,7 @@ function MachineCard({ machine, index }) {
                   <p className="text-white/55 text-[13px] font-light leading-relaxed">{machine.whyItMatters}</p>
 
                   <p className="text-white/70 text-[15px] font-light leading-snug mt-6">
-                    <span className="text-white/35">In short — </span>{machine.inShort}
+                    <span className="text-white/35">In short: </span>{machine.inShort}
                   </p>
                 </div>
               </motion.div>
@@ -286,8 +286,8 @@ export default function MachinesPage2() {
   return (
     <PageTransition>
       <Seo
-        title="The Machines — Robot Brush Machine & Battery Electric Pressure Washer"
-        description="Two battery-electric machines work together to deliver the clean: a patented Robot Brush Machine that physically scrubs building exteriors, and a Battery Electric Pressure Washer for detail work — up to 85% less water and zero on-site emissions."
+        title="The Machines | Robot Brush Machine and Battery Electric Pressure Washer"
+        description="Two battery-electric machines that work together: a patented Robot Brush Machine that scrubs the outside of the building, and a Battery Electric Pressure Washer for the detail work. Up to 85% less water and zero emissions on site."
         path="/machines"
       />
       <ScrollParticles />

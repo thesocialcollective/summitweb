@@ -16,7 +16,7 @@ const DIST = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const BASE = SITE_URL;
 const IMG = `${BASE}/media/img/robot-facade-new.jpg`;
 
-const DEFAULT_TITLE = 'Summit BWT — Electric Building Wash Technology';
+const DEFAULT_TITLE = 'Summit BWT | Electric Building Wash Technology';
 
 const routes = [
   {
@@ -24,31 +24,31 @@ const routes = [
     title: DEFAULT_TITLE,
     ogTitle: DEFAULT_TITLE,
     description:
-      'Commercial building wash powered by battery-electric technology that physically scrubs the building rather than relying on water volume — up to 85% less water than conventional methods, zero on-site emissions, and no work at height. Backed by 40 years of JT Group experience.',
+      'Commercial building washing with battery-electric machines that scrub the building instead of relying on water pressure. Up to 85% less water, zero emissions on site and no work at height. Backed by 40 years of JT Group experience.',
   },
   {
     path: '/machines',
-    ogTitle: 'The Machines — Robot Brush Machine & Battery Electric Pressure Washer',
+    ogTitle: 'The Machines | Robot Brush Machine and Battery Electric Pressure Washer',
     description:
-      'Two battery-electric machines work together to deliver the clean: a patented Robot Brush Machine that physically scrubs building exteriors, and a Battery Electric Pressure Washer for detail work — up to 85% less water and zero on-site emissions.',
+      'Two battery-electric machines that work together: a patented Robot Brush Machine that scrubs the outside of the building, and a Battery Electric Pressure Washer for the detail work. Up to 85% less water and zero emissions on site.',
   },
   {
     path: '/history',
-    ogTitle: 'Our Story — Born from 40 Years in the Building Wash Industry',
+    ogTitle: 'Our Story | 40 Years in the Building Wash Industry',
     description:
-      'Summit Building Wash Technologies was born from 40 years on the ground in the building wash industry. Backed by JT Group, we built battery-electric technology that physically scrubs the building rather than relying on water volume.',
+      'Summit Building Wash Technologies grew out of 40 years in the building wash industry. Backed by JT Group, we build battery-electric machines that scrub the building instead of relying on water pressure.',
   },
   {
     path: '/discover',
-    ogTitle: 'Discover — Robotic Building Wash in Action',
+    ogTitle: 'Discover | Summit in Action',
     description:
-      "See Summit BWT's battery-electric robotic building wash and Battery Electric Pressure Washer at work across New Zealand — plus coverage in the media. Precision over volume: we scrub, we don't just spray.",
+      "See the Robot Brush Machine and Battery Electric Pressure Washer at work around New Zealand, plus what the media has said about Summit BWT.",
   },
   {
     path: '/contact',
     ogTitle: 'Contact',
     description:
-      "Talk to Summit BWT about commercial building wash powered by battery-electric technology. Tell us about your site or fleet and we'll show you what Summit can do — cleaner results, less water, less risk.",
+      "Talk to Summit BWT about battery-electric commercial building washing. Tell us about your building or fleet and we'll show you what Summit can do.",
   },
 ];
 

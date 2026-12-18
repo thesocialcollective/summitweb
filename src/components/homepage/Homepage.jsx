@@ -16,7 +16,7 @@ export default function Homepage() {
   return (
     <PageTransition>
       <Seo
-        description="Commercial building wash powered by battery-electric technology that physically scrubs the building rather than relying on water volume — up to 85% less water than conventional methods, zero on-site emissions, and no work at height. Backed by 40 years of JT Group experience."
+        description="Commercial building washing with battery-electric machines that scrub the building instead of relying on water pressure. Up to 85% less water, zero emissions on site and no work at height. Backed by 40 years of JT Group experience."
         path="/"
       />
       <ScrollParticles />

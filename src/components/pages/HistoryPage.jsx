@@ -8,11 +8,11 @@ import Seo from '../common/Seo';
 import Photo from '../common/Photo';
 
 const values = [
-  { title: 'Precision over volume.', body: "We scrub — we don't just spray. It's a fundamentally different approach, and it shows in the result." },
-  { title: 'Evidence, not assertion.', body: 'Every claim we make about our technology is backed by real data and real results on real buildings.' },
-  { title: 'Built on experience.', body: "Our technology exists because of decades of hands-on industry knowledge, not despite it. We're not a startup guessing at what buildings need. We already know." },
-  { title: 'Safety by design.', body: "Reducing the need to position people at height isn't a side benefit of our technology. It's core to how we've designed it." },
-  { title: 'Environmental responsibility.', body: "Battery-electric power and significantly reduced water use aren't marketing angles for us. They're a genuine part of how we operate and a real credential for the building owners we work with." },
+  { title: 'We scrub, not just spray.', body: 'Scrubbing is a different way of cleaning a building, and you can see it in the result.' },
+  { title: 'We back it up.', body: 'What we say about our machines comes from real results on real buildings.' },
+  { title: 'Built on experience.', body: "We've spent decades cleaning buildings ourselves. We built these machines because we know what buildings need." },
+  { title: 'Safety first.', body: 'Cutting down the need for people to work at height was one of the main reasons we built this technology.' },
+  { title: 'Looking after the environment.', body: 'Battery power and using far less water are part of how we work every day. They also give the building owners we work with something real to report on.' },
 ];
 
 // Two consistent type sizes carry the whole story: one body size for every
@@ -120,8 +120,8 @@ export default function HistoryPage() {
   return (
     <PageTransition>
       <Seo
-        title="Our Story — Born from 40 Years in the Building Wash Industry"
-        description="Summit Building Wash Technologies was born from 40 years on the ground in the building wash industry. Backed by JT Group, we built battery-electric technology that physically scrubs the building rather than relying on water volume."
+        title="Our Story | 40 Years in the Building Wash Industry"
+        description="Summit Building Wash Technologies grew out of 40 years in the building wash industry. Backed by JT Group, we build battery-electric machines that scrub the building instead of relying on water pressure."
         path="/history"
       />
       <ScrollParticles />
@@ -139,18 +139,17 @@ export default function HistoryPage() {
             <AnimatedSection>
               <Label>Who we are</Label>
               <p className={bodyText}>
-                Summit Building Wash Technologies was born from 40 years on the ground in the building wash industry.
-                That's four decades of knowing exactly what buildings need and, just as importantly, where conventional
-                methods fall short.
+                Summit Building Wash Technologies grew out of 40 years in the building wash industry. In that time
+                we've learned exactly what buildings need, and where the usual methods fall short.
               </p>
               <p className={`${bodyText} mt-6`}>
-                Those decades belong to JT Group, the commercial cleaning and building services business behind us,
-                whose client relationships and operational expertise underpin everything we build. Summit BWT was
-                created to solve a problem the industry has lived with for too long: water pressure alone isn't enough
-                to properly clean a building.
+                Those 40 years belong to JT Group, the commercial cleaning and building services business behind us.
+                Their clients and know-how are behind everything we build. We started Summit BWT to fix a problem the
+                industry has put up with for too long. Water pressure on its own isn't enough to properly clean a
+                building.
               </p>
               <p className={`${statementText} mt-10`}>
-                So we built something better.
+                We built something better.
               </p>
             </AnimatedSection>
           </article>
@@ -174,17 +173,16 @@ export default function HistoryPage() {
             <AnimatedSection>
               <Label>What we do</Label>
               <p className={bodyText}>
-                Summit BWT provides commercial building wash services powered by purpose-built, battery-electric
-                technology housed inside a fully self-contained mobile unit that arrives on-site ready to work.
+                Summit BWT provides commercial building washing using our own battery-electric machines. Everything is
+                housed in a self-contained mobile unit that turns up on site ready to go.
               </p>
               <p className={`${bodyText} mt-6`}>
-                Rather than relying on water volume the way drones and traditional water blasters do, our technology
-                physically scrubs the building. The result is a deeper, more thorough clean, delivered with a fraction of
-                the water and none of the risk to surfaces or sealants that high-pressure methods can bring.
+                Drones and traditional water blasters rely on lots of water. Our machines scrub the building instead.
+                You get a deeper clean using a fraction of the water, without the risk to surfaces and sealants that
+                high pressure can cause.
               </p>
               <p className={`${bodyText} mt-6 pl-5 border-l border-white/15`}>
-                In New Zealand, Summit BWT provides the machinery and technology. The building wash service itself is
-                delivered by JT Group.
+                In New Zealand, Summit BWT provides the machines and technology, and JT Group does the washing.
               </p>
             </AnimatedSection>
 
@@ -192,9 +190,9 @@ export default function HistoryPage() {
             <AnimatedSection className="mt-24 md:mt-32">
               <Label>Our mission</Label>
               <p className={statementText}>
-                To change what's possible in commercial building wash — a cleaner result, with less water, less risk and
-                less impact, for the building owners, facilities managers and maintenance teams who look after our
-                high-rise buildings.
+                To change what's possible in commercial building washing. A cleaner result with less water, less risk and
+                less impact, for the owners, facilities managers and maintenance teams who look after our high-rise
+                buildings.
               </p>
             </AnimatedSection>
 
@@ -222,31 +220,30 @@ export default function HistoryPage() {
             <AnimatedSection className="mt-24 md:mt-32">
               <Label>How our technology works</Label>
               <p className={bodyText}>
-                Everything travels inside a battery-electric truck. Two purpose-built machines do the work:
+                Everything travels in a battery-electric truck, and two machines we built ourselves do the work:
               </p>
               <ul className="mt-4 space-y-3">
                 <li className={`${bodyText} flex gap-4`}>
                   <span className="mt-[13px] w-3 h-px bg-white/35 flex-shrink-0" />
                   <span>
-                    A <span className="text-white">Robot Brush Machine</span> that physically scrubs the exterior of the
-                    building, replacing water pressure with direct, controlled contact.
+                    A <span className="text-white">Robot Brush Machine</span> that scrubs the outside of the building in
+                    direct contact with the surface, instead of relying on water pressure.
                   </span>
                 </li>
                 <li className={`${bodyText} flex gap-4`}>
                   <span className="mt-[13px] w-3 h-px bg-white/35 flex-shrink-0" />
                   <span>
-                    A <span className="text-white">Battery Electric Pressure Washer</span> that handles detail work,
-                    powered entirely by battery rather than fuel.
+                    A <span className="text-white">Battery Electric Pressure Washer</span> that handles the detail work,
+                    running on battery instead of fuel.
                   </span>
                 </li>
               </ul>
               <p className={`${bodyText} mt-6`}>
-                Together they deliver a cleaner result while using significantly less water than conventional building
-                wash methods, with zero on-site emissions from the pressure washer and none of the health and safety
-                risk that comes with positioning personnel over the side of a building.
+                Together they give you a cleaner building using far less water than the usual methods. The pressure
+                washer produces zero emissions on site, and nobody has to be positioned over the side of the building.
               </p>
               <p className={`${statementText} mt-10`}>
-                It's building washing, rethought from the ground up.
+                That's building washing, done properly.
               </p>
             </AnimatedSection>
 
