@@ -26,7 +26,7 @@ export default function Sidebar({ mobileOpen, onClose }) {
       <Link to="/" className="flex items-center h-[72px] px-6 border-b border-white/[0.06]">
         <img
           src={LOGO_URL}
-          alt="Summit BWT"
+          alt="SummitBWT"
           width="74"
           height="24"
           className="h-[24px] w-auto brightness-0 invert opacity-90"

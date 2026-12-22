@@ -33,7 +33,7 @@ const features = [
     ),
   },
   {
-    title: 'No Work at Height',
+    title: 'No Rope Access or Abseiling',
     description: 'Nobody has to go over the side of the building.',
     icon: (
       <svg {...iconProps}>

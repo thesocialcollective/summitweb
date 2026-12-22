@@ -144,7 +144,7 @@ export default function HistoryPage() {
               </p>
               <p className={`${bodyText} mt-6`}>
                 Those 40 years belong to JT Group, the commercial cleaning and building services business behind us.
-                Their clients and know-how are behind everything we build. We started Summit BWT to fix a problem the
+                Their clients and know-how are behind everything we build. We started SummitBWT to fix a problem the
                 industry has put up with for too long. Water pressure on its own isn't enough to properly clean a
                 building.
               </p>
@@ -159,7 +159,7 @@ export default function HistoryPage() {
             <div className="h-[300px] md:h-[460px] rounded-3xl overflow-hidden">
               <Photo
                 src="/media/img/machine-ground.webp"
-                alt="Summit BWT self-contained mobile building wash unit on site"
+                alt="SummitBWT self-contained mobile building wash unit on site"
                 sizes="(min-width: 1024px) 50vw, 100vw"
                 loading="lazy"
                 decoding="async"
@@ -173,7 +173,7 @@ export default function HistoryPage() {
             <AnimatedSection>
               <Label>What we do</Label>
               <p className={bodyText}>
-                Summit BWT provides commercial building washing using our own battery-electric machines. Everything is
+                SummitBWT provides commercial building washing using our own battery-electric machines. Everything is
                 housed in a self-contained mobile unit that turns up on site ready to go.
               </p>
               <p className={`${bodyText} mt-6`}>
@@ -182,7 +182,7 @@ export default function HistoryPage() {
                 high pressure can cause.
               </p>
               <p className={`${bodyText} mt-6 pl-5 border-l border-white/15`}>
-                In New Zealand, Summit BWT provides the machines and technology, and JT Group does the washing.
+                In New Zealand, SummitBWT provides the machines and technology, and JT Group does the washing.
               </p>
             </AnimatedSection>
 

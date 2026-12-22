@@ -7,7 +7,7 @@ const cards = [
   {
     id: 'facade',
     image: '/media/img/robot-facade-new.webp',
-    alt: 'Summit BWT robotic wash machine climbing a glass facade',
+    alt: 'SummitBWT robotic wash machine climbing a glass facade',
     // Robot sits right-of-centre — pull the mobile crop across to it
     objectClass: 'object-[70%_center] sm:object-center',
   },

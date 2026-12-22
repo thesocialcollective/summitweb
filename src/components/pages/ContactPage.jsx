@@ -26,7 +26,7 @@ export default function ContactPage() {
     <PageTransition>
       <Seo
         title="Contact"
-        description="Talk to Summit BWT about battery-electric commercial building washing. Tell us about your building or fleet and we'll show you what Summit can do."
+        description="Talk to SummitBWT about battery-electric commercial building washing. Tell us about your building or fleet and we'll show you what Summit can do."
         path="/contact"
       />
       <ScrollParticles />
@@ -41,7 +41,7 @@ export default function ContactPage() {
           >
             <Photo
               src="/media/img/trade-founder.webp"
-              alt="Summit BWT on site"
+              alt="SummitBWT on site"
               sizes="(min-width: 1024px) 50vw, 100vw"
               fetchPriority="high"
               decoding="async"

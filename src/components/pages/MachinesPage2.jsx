@@ -33,7 +33,7 @@ const icons = {
   signal: (<svg {...iconProps}><path d="M4 20V10M9 20V4M14 20v-8M19 20V8" /></svg>),
 };
 
-// Facts from the approved Summit BWT website documents and the Electric Water
+// Facts from the approved SummitBWT website documents and the Electric Water
 // Blaster spec sheet (updated with Ben Zimmer's corrections, Dec 2026).
 const machines = [
   {
@@ -42,7 +42,7 @@ const machines = [
     objectPosition: 'center',
     status: 'Patented technology',
     features: [
-      { label: 'No Work at Height', icon: icons.shieldCheck },
+      { label: 'No Rope Access or Abseiling', icon: icons.shieldCheck },
       { label: 'Up to 85% Less Water', icon: icons.droplet },
       { label: 'Car-Wash Style Brush', icon: icons.brush },
       { label: 'Work of 6–8 Abseilers', icon: icons.faster },
