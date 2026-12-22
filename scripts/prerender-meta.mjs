@@ -24,7 +24,7 @@ const routes = [
     title: DEFAULT_TITLE,
     ogTitle: DEFAULT_TITLE,
     description:
-      'Commercial building washing with battery-electric machines that scrub the building instead of relying on water pressure. Up to 85% less water, zero emissions on site and no work at height. Backed by 40 years of JT Group experience.',
+      'Commercial building washing with battery-electric machines that scrub the building instead of relying on water pressure. Up to 85% less water and zero emissions on site, with no need for rope access or abseiling. Backed by 40 years of JT Group experience.',
   },
   {
     path: '/machines',

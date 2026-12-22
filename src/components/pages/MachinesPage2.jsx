@@ -42,7 +42,7 @@ const machines = [
     objectPosition: 'center',
     status: 'Patented technology',
     features: [
-      { label: 'No Work at Height', icon: icons.shieldCheck },
+      { label: 'No Rope Access or Abseiling', icon: icons.shieldCheck },
       { label: 'Up to 85% Less Water', icon: icons.droplet },
       { label: 'Car-Wash Style Brush', icon: icons.brush },
       { label: 'Work of 6–8 Abseilers', icon: icons.faster },

@@ -7,7 +7,7 @@ const machines = [
   {
     name: 'Robot Brush Machine',
     image: '/media/img/robot-front.webp',
-    points: ['Patented robotic technology', 'Does the work of 6–8 abseilers a day', 'No work at height'],
+    points: ['Patented robotic technology', 'Does the work of 6–8 abseilers a day', 'No rope access or abseiling'],
   },
   {
     name: 'Battery Electric Pressure Washer',
