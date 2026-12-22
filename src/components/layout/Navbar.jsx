@@ -35,7 +35,7 @@ export default function Navbar() {
           <Link to="/" className="flex items-center">
             <img
               src={LOGO_URL}
-              alt="Summit BWT"
+              alt="SummitBWT"
               width="86"
               height="28"
               className="h-[28px] w-auto brightness-0 invert opacity-90"

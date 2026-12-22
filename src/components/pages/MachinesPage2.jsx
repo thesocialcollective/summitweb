@@ -33,7 +33,7 @@ const icons = {
   signal: (<svg {...iconProps}><path d="M4 20V10M9 20V4M14 20v-8M19 20V8" /></svg>),
 };
 
-// Facts from the approved Summit BWT website documents and the Electric Water
+// Facts from the approved SummitBWT website documents and the Electric Water
 // Blaster spec sheet (updated with Ben Zimmer's corrections, Dec 2026).
 const machines = [
   {

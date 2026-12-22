@@ -44,7 +44,7 @@ export default function Login() {
           directly, instead of showing the homepage's title and canonical. */}
       <Seo
         title="Client Portal"
-        description="Sign in to the Summit BWT client portal."
+        description="Sign in to the SummitBWT client portal."
         noindex
       />
       {/* Left — sign in */}
@@ -54,7 +54,7 @@ export default function Login() {
           <Link to="/" className="inline-block">
             <img
               src={LOGO_URL}
-              alt="Summit BWT"
+              alt="SummitBWT"
               width="80"
               height="26"
               className="h-[26px] w-auto brightness-0 invert opacity-90"

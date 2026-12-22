@@ -14,7 +14,7 @@ const articles = [
   {
     outlet: 'Business View Oceania',
     logo: '/media/logos/business-view-oceania.png',
-    title: 'Building Wash Robotics: an interview with Summit BWT',
+    title: 'Building Wash Robotics: an interview with SummitBWT',
     action: 'Read',
     url: 'https://businessviewoceania.com/summit-building-wash-technologies-building-wash-robotics/',
   },
@@ -83,7 +83,7 @@ export default function DiscoverPage() {
     <PageTransition>
       <Seo
         title="Discover | Summit in Action"
-        description="See the Robot Brush Machine and Battery Electric Pressure Washer at work around New Zealand, plus what the media has said about Summit BWT."
+        description="See the Robot Brush Machine and Battery Electric Pressure Washer at work around New Zealand, plus what the media has said about SummitBWT."
         path="/discover"
       />
       <ScrollParticles />

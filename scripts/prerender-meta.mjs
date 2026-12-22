@@ -16,7 +16,7 @@ const DIST = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const BASE = SITE_URL;
 const IMG = `${BASE}/media/img/robot-facade-new.jpg`;
 
-const DEFAULT_TITLE = 'Summit BWT | Electric Building Wash Technology';
+const DEFAULT_TITLE = 'SummitBWT | Electric Building Wash Technology';
 
 const routes = [
   {
@@ -42,20 +42,20 @@ const routes = [
     path: '/discover',
     ogTitle: 'Discover | Summit in Action',
     description:
-      "See the Robot Brush Machine and Battery Electric Pressure Washer at work around New Zealand, plus what the media has said about Summit BWT.",
+      "See the Robot Brush Machine and Battery Electric Pressure Washer at work around New Zealand, plus what the media has said about SummitBWT.",
   },
   {
     path: '/contact',
     ogTitle: 'Contact',
     description:
-      "Talk to Summit BWT about battery-electric commercial building washing. Tell us about your building or fleet and we'll show you what Summit can do.",
+      "Talk to SummitBWT about battery-electric commercial building washing. Tell us about your building or fleet and we'll show you what Summit can do.",
   },
 ];
 
 const escapeAttr = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
 function applyMeta(html, route) {
-  const title = route.title || `${route.ogTitle} | Summit BWT`;
+  const title = route.title || `${route.ogTitle} | SummitBWT`;
   const url = `${BASE}${route.path}`;
   const desc = escapeAttr(route.description);
   const ogTitle = escapeAttr(route.ogTitle);

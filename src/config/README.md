@@ -1,4 +1,4 @@
-# Adding New Clients to Summit BWT Portal
+# Adding New Clients to SummitBWT Portal
 
 ## Quick Start
 
@@ -14,7 +14,7 @@ To add a new client to the portal:
 
 Each machine needs a Blynk auth token. Get these from:
 - The Blynk dashboard for the machine
-- Or from the Summit BWT team
+- Or from the SummitBWT team
 
 ### 2. Add Machine Configuration
 
@@ -92,4 +92,4 @@ If machine data isn't showing:
 
 For Blynk tokens or assistance:
 - Email: ray@summitbwt.com
-- Summit BWT Technical Team
+- SummitBWT Technical Team
